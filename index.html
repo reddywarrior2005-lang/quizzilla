@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizZilla - Discover Your Personality</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">🦖 QuizZilla</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#quizzes">Quizzes</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="tag">✨ Discover something amazing</span>
+
+                <h1>Who Are You <span>Really?</span></h1>
+
+                <p>
+                    Take fun personality quizzes, discover your hidden
+                    traits and learn something new about yourself!
+                </p>
+
+                <a href="#quizzes" class="start-btn">
+                    Explore Quizzes →
+                </a>
+            </div>
+
+            <div class="hero-emoji">🧠✨</div>
+        </section>
+
+        <section id="quiz-area" class="quiz-area" style="display:none;"></section>
+        <section class="quizzes" id="quizzes">
+            <h2>Explore Our Quizzes</h2>
+            <p class="section-subtitle">
+                Find out what makes you unique!
+            </p>
+
+            <div class="quiz-grid">
+
+                
+<div class="quiz-card">
+    <div class="quiz-icon">🧠</div>
+    <h3>Personality Test</h3>
+    <p>Discover your true personality type.</p>
+    <button onclick="startQuiz('personality')">
+        Start Quiz →
+    </button>
+</div>
+
+<div class="quiz-card">
+    <div class="quiz-icon">🌈</div>
+    <h3>Hidden Superpower</h3>
+    <p>Discover your secret strengths.</p>
+    <button onclick="startQuiz('superpower')">
+        Start Quiz →
+    </button>
+</div>
+
+<div class="quiz-card">
+    <div class="quiz-icon">❤️</div>
+    <h3>Love Personality</h3>
+    <p>Discover how you express love.</p>
+    <button onclick="startQuiz('love')">
+        Start Quiz →
+    </button>
+</div>
+
+<div class="quiz-card">
+    <div class="quiz-icon">👫</div>
+    <h3>Friendship Test</h3>
+    <p>Discover what kind of friend you are.</p>
+    <button onclick="startQuiz('friendship')">
+        Start Quiz →
+    </button>
+</div>
+
+
+            </div>
+        </section>
+    </main>
+
+    <footer id="about">
+        <h3>🦖 QuizZilla</h3>
+        <p>Discover yourself. Have fun. Share your results!</p>
+        <p>© 2026 QuizZilla. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
