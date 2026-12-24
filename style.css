@@ -355,3 +355,50 @@ footer p {
         padding: 30px 15px;
     }
 }
+
+.ad-container {
+    width: 100%;
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.ad-container p {
+    color: #999;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+/* Adsterra Smartlink Button */
+.smartlink-box {
+    text-align: center;
+    margin: 35px auto;
+    padding: 25px;
+    max-width: 600px;
+    background: white;
+    border-radius: 15px;
+}
+
+.smartlink-box p {
+    color: #555;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.smartlink-box a {
+    display: inline-block;
+    background: linear-gradient(135deg, #7b2ff7, #f107a3);
+    color: white;
+    padding: 12px 28px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.smartlink-box a:hover {
+    opacity: 0.85;
+}
